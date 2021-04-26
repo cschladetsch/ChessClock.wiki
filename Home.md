@@ -1,7 +1,7 @@
-# ChessClock Main Page
+# ChessClock
 
-Refer to
+Refer to main Readme, or:
 
-* [Hardware]
-* [Software]
-* [Development Cycle]
+* [Hardware](hardware)
+* [Software](software)
+* [Development Cycle](dev-cycle)
