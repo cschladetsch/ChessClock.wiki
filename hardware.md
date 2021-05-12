@@ -1,3 +1,3 @@
 # Hardware
 
-Token.
+See [Display](/External/Display.md).
