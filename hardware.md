@@ -1,3 +1,3 @@
 # Hardware
 
-See [Display](/External/Display.md).
+See [Display](/Wiki/Display.md).
