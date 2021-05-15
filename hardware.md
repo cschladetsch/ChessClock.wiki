@@ -11,15 +11,15 @@ All Prices in AUD except where noted.
 Current spec as it stands:
 
 * Pi 3B+ - $70
-* Arduino Uno 3 - $25
+* ~~Arduino Uno 3 - $25~~
 * Little Bird 5" 800x480 Display - $59
 * Cherry Red Switches - $5
 * 9V Square Battery - $9
 * Speakers - $25
 
-**Total hardware cost: ~$200**
+**Total hardware cost: ~$175**
 
-This of course excludes a lot of little details, and printing time/cost and so on. *Total physical component cost is expected to be ~$250.*
+This of course excludes a lot of little details, and printing time/cost, and so on. *Total physical component cost is expected to be ~$225.*
 
 The following is a breakdown of some options.
 
@@ -30,7 +30,7 @@ It won't be enough to have just a Pi. We will need digital and analog inputs as 
 | What                                                         | Cost | Use              | Avail |
 | ------------------------------------------------------------ | ---- | ---------------- | ----- |
 | [Pi 3](https://www.littlebird.com.au/products/raspberry-pi-3-model-b-f1990217-84ed-4cd4-a75a-bd1962465bd8) | $69  | Main driver      | No    |
-| [Arduino Uno R3](https://www.littlebird.com.au/products/uno-r3-little-bird) | $25  | Input Controller | Yes   |
+| ~~[Arduino Uno R3](https://www.littlebird.com.au/products/uno-r3-little-bird)~~ | $25  | Not Needed? | Yes |
 
 ## Switches
 
