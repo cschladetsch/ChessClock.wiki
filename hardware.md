@@ -34,7 +34,7 @@ It won't be enough to have just a Pi. We will need digital and analog inputs as 
 
 ## Switches
 
-These are used at the end-stops for the rocker arms. There's really only one option here because it's the best option. However will required printed parts for integration to rocker arm mechanism.
+These are used at the end-stops for the rocker arms. There's really only one option here because it's the best option. However will required printed parts for integration to the rocker arm mechanism.
 
 | What                                                         | Cost  | Use               | Avail |
 | ------------------------------------------------------------ | ----- | ----------------- | ----- |
@@ -46,7 +46,8 @@ Optional for prototype, but a nice to have. Could count-down time remaining, giv
 
 | What                                                         | Cost | Use          | Avail |
 | ------------------------------------------------------------ | ---- | ------------ | ----- |
-| [Stereo Speakers](https://www.littlebird.com.au/products/adafruit-i2s-3w-stereo-speaker-bonnet-for-raspberry-pi-mini-kit) | $25  | Sound output | Yes   | [Smaller Speakers](https://core-electronics.com.au/mini-external-usb-stereo-speaker.html) | $28 | Sound | Yes |
+| [Stereo Speakers](https://www.littlebird.com.au/products/adafruit-i2s-3w-stereo-speaker-bonnet-for-raspberry-pi-mini-kit) | $25 | Sound output | Yes | 
+| [Smaller Speakers](https://core-electronics.com.au/mini-external-usb-stereo-speaker.html) | $28 | Sound | Yes |
 
 
 ## Displays
