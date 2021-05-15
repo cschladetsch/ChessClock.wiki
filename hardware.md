@@ -46,7 +46,8 @@ Optional for prototype, but a nice to have. Could count-down time remaining, giv
 
 | What                                                         | Cost | Use          | Avail |
 | ------------------------------------------------------------ | ---- | ------------ | ----- |
-| [Stereo Speakers](https://www.littlebird.com.au/products/adafruit-i2s-3w-stereo-speaker-bonnet-for-raspberry-pi-mini-kit) | $25  | Sound output | Yes   |
+| [Stereo Speakers](https://www.littlebird.com.au/products/adafruit-i2s-3w-stereo-speaker-bonnet-for-raspberry-pi-mini-kit) | $25  | Sound output | Yes   | [Smaller Speakers](https://core-electronics.com.au/mini-external-usb-stereo-speaker.html) | $28 | Sound | Yes|
+
 
 ## Displays
 
