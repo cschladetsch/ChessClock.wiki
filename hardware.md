@@ -34,7 +34,7 @@ It won't be enough to have just a Pi. We will need digital and analog inputs as 
 
 ## Switches
 
-These are used at the end-stops for the rocker arms. There's really only one option here because it's the best option. However will required printed parts for integration to the rocker arm mechanism.
+These are used at the end-stops for the rocker arms. There's really only one option here because it's the best option. However, will require printed parts for integration to the rocker arm mechanism. See also switches at [JayCar Switches](https://www.jaycar.com.au/search?text=micro+switch&CSRFToken=1ed5598e-28b0-4d47-a1e8-5a9711a1ee5b)
 
 | What                                                         | Cost  | Use               | Avail |
 | ------------------------------------------------------------ | ----- | ----------------- | ----- |
