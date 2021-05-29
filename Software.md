@@ -1,39 +1,12 @@
 # Software Architecture
 
-Use Unity3d to target Android running on a Raspberry Pi 3+.
+The system is based on SDL 2.0.
 
-The prototype is already in the repo.
+The main language used is C++ 11.
 
-## File Structure
+The key elements are:
+* [Resource Management](ResourceSystem)
+* [Rendering](RenderSystem)
+* [Audio](AudioSystem)
+* [Event Model](EventSystem)
 
-App/
-
-​	*Various Source*
-
-​	Interface/
-
-​	System/
-
-​			Lichess/
-
-​			YouTube/
-
-​			Audio/
-
-​				Music/
-
-​				Foley/
-
-​		*Various Source*
-
-Prefabs/
-
-Scenes/
-
-Shaders/
-
-Materials/
-
-Audio/
-
-*Misc Unity3d stuff*
