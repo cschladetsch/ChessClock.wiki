@@ -1,1 +1,1 @@
-© 2021 Christian Schladetsch
+© 2021 Christian Schladetsch & Conor O'Kane
