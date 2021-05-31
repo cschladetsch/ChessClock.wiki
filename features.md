@@ -27,6 +27,7 @@ Other screens needed:
 * Welcome/startup screen with optional name entry.
 * Options screen.
 * Select a time mode.
+* Pre-game screen (select white player).
 * Game over - confirm winner.
 * Game over - stats screen (history for matches with these 2 players), play again or go to options or time mode select.
 
