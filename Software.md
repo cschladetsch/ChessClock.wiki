@@ -1,6 +1,6 @@
 # Software Architecture
 
-The system is based on SDL 2.0.
+The system is loosely inspired by the Unity3d architecture.
 
 The main language used is C++ 11.
 
@@ -9,4 +9,5 @@ The key elements are:
 * [Rendering](RenderSystem)
 * [Audio](AudioSystem)
 * [Event Model](EventSystem)
-
+* [Scenes](Scene)
+* [Objects](Object)
