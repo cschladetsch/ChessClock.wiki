@@ -1,1 +1,1 @@
-See [rendering](Rendering).
+See [rendering](RenderSystem).
