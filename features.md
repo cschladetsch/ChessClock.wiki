@@ -12,6 +12,25 @@ Here're some ideas on what can be done with this clock:
 * ~~Show millisecond accuracy.~~
 * Add Fishcer Random support.
 
+## Prototype screens
+Lichess dark theme:
+
+Game in progress  
+
+![](http://cokane.com/chessclock/wiki/Clockface_inprogress_lichess.png)
+
+Game paused
+
+![](http://cokane.com/chessclock/wiki/Clockface_paused_lichess.png)
+
+Other screens needed:
+* Welcome/startup screen with optional name entry.
+* Options screen.
+* Select a time mode.
+* Game over - confirm winner.
+* Game over - stats screen (history for matches with these 2 players), play again or go to options or time mode select.
+
+
 ## Nice to have
 * Premoves
   * Will require a third rocker position.
