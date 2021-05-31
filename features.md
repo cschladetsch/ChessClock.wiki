@@ -23,6 +23,10 @@ Game paused
 
 ![](http://cokane.com/chessclock/wiki/Clockface_paused_lichess.png)
 
+Analog clock theme:
+
+![](http://cokane.com/chessclock/wiki/Clockface_analog.png)
+
 Other screens needed:
 * Welcome/startup screen with optional name entry.
 * Options screen.
