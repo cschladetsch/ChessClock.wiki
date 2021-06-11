@@ -14,7 +14,7 @@ Current spec as it stands:
 * ~~Arduino Uno 3 - $25~~
 * Little Bird 5" 800x480 Display - $59
 * Cherry Red Switches - $5
-* 9V Square Battery - $9
+* ~~9V Square Battery - $9~~ This will fry the Pi! See *Batteries* section below.
 * Speakers - $25
 
 **Total hardware cost: ~$175**
