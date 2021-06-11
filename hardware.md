@@ -69,6 +69,8 @@ Battery is important as it has to provide the correct voltage ranges for the var
 
 See [pi power specs](https://www.raspberrypi.org/documentation/faqs/#pi-power-specs). The maximum voltage for pi is 6V, and the current draw is ~400mAh with a screen attached. So basically, nothing in the list is suitable, except maybe 4x AA batteries.
 
+The official documentation suggests a 5.1V power supply with a recommended input current of about 2.5A.
+
 | What                                                         | Cost | Size   | Voltage  | Avail | Rechargeable |
 | ------------------------------------------------------------ | ---- | ------ | -------- | ----- | ------------ |
 | [18650 Battery](https://www.18650batterystore.com/collections/18650-batteries) | $7   | >AA    | 3.6V     | Yes   | Yes          |
