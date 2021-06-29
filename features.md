@@ -23,6 +23,10 @@ Game paused
 
 ![](http://cokane.com/chessclock/wiki/Clockface_paused_lichess.png)
 
+Setup screen
+
+![](http://cokane.com/chessclock/wiki/SetupScreen_lichess.png)
+
 Analog clock theme:
 
 ![](http://cokane.com/chessclock/wiki/Clockface_analog.png)
