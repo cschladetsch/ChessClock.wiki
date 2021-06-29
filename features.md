@@ -25,7 +25,7 @@ Game paused
 
 Setup screen
 
-![](http://cokane.com/chessclock/wiki/SetupScreen_lichess.png)
+![](http://cokane.com/chessclock/wiki/SetupScreen_lichess2.png)
 
 Analog clock theme:
 
