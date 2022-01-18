@@ -7,3 +7,4 @@ Refer to main Readme, or:
 * [Software](software)
 * [Features](features)
 * [Development Cycle](development-cycle)
+* [Smart Board](Smart Board Initial Links)
