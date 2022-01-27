@@ -52,4 +52,4 @@ Other screens needed:
   * Custom sound effects
 ## Stretch Goals
 * Game analysis with *StockFish* at any time
-  * Will require image recognition addition with camera and NN training.
+  * Will require piece location hardware or image recognition addition with camera and NN training.
